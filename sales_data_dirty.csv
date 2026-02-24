@@ -1,0 +1,19 @@
+order_id,customer_name,gender,city,product_category,unit_price,quantity,order_date,payment_method,discount
+1001,Ali Khan,M,Karachi,Electronics,45000,1,2023-01-05,Credit Card,5
+1002,Sara Ahmed,F,Lahore,Fashion,2500,2,2023-01-07,Cash,
+1003,Bilal Hussain,M,Islamabad,Electronics,60000,1,2023-02-10,Debit Card,10
+1004,Ayesha Malik,F,Karachi,Groceries,500,10,2023-02-11,Credit Card,0
+1002,Sara Ahmed,F,Lahore,Fashion,2500,2,2023-01-07,Cash,   # Duplicate row
+1005,Unknown,,Lahore,Electronics,,1,2023-03-01,Credit Card,5
+1006,Hassan Ali,M,,Fashion,3000,3,2023-03-05,Online Payment,5
+1007,Amina Noor,F,Islamabad,Groceries,700,8,,Cash,0
+1008,Ali Khan,M,Karachi,Electronics,48000,1,2023-04-10,Debit Card,15
+1009,Sara Ahmed,F,Lahore,Fashion,2600,2,2023-04-11,Credit Card,5
+1010,Bilal Hussain,M,Peshawar,Groceries,800,4,2023-05-12,,0
+1011,Ayesha Malik,F,Karachi,Electronics,47000,1,2023-06-15,Debit Card,20
+1012,Hassan Ali,M,Lahore,Fashion,3100,3,2023-06-18,Cash,5
+1013,Amina Noor,F,Islamabad,Groceries,900,5,2023-06-20,Credit Card,0
+1014,,M,Karachi,Electronics,50000,1,2023-07-10,Credit Card,10
+1015,Ali Khan,M,Karachi,,4500,2,2023-08-01,Online Payment,5
+1016,Sara Ahmed,F,Lahore,Fashion,2800,2,2023-09-12,Cash,
+1017,Bilal Hussain,M,Islamabad,Electronics,60000,,2023-10-22,Credit Card,10
